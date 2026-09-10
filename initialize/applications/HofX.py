@@ -89,8 +89,8 @@ class HofX(Component):
 
     ## maxIODAPoolSize
     # maximum number of IO pool members in IODA writer class
-    # OPTIONS: 1 to NPE, default: 10
-    'maxIODAPoolSize': [1, int],
+    # OPTIONS: 1 to NPE, 4 for reduced runtime, default: 10
+    'maxIODAPoolSize': [4, int],
 
     ## radianceThinningDistance
     # distance (km) used for the Gaussian Thinning filter for all radiance-based observations
