@@ -40,6 +40,10 @@ if ( "$NCARHOST" == "derecho" ) then
     setenv CYLC_ENV /glade/work/jwittig/conda-envs/my-cylc8.2
   endif
 
+  which conda >& /dev/null
+  if ( $status != 0) then
+    module load conda
+  endif
   if ( $CYLC_DEBUG > 1) then
     echo $0 conda activate $CYLC_ENV
   endif
