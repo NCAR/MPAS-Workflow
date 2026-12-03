@@ -567,6 +567,18 @@ if ( $status == 0 ) then
   end
 endif
 
+# if any RTTOVCPP obs operator sets 'use hydrometeors: true', then hydrometeors
+# must be included in both the Analysis and State variables
+grep 'use hydrometeors: true' $thisYAML
+if ( $status == 0 ) then
+  foreach hydro ($MPASHydroStateVariables_rttovcpp)
+    set StateVariables = ($StateVariables $hydro)
+  end
+  foreach hydro ($MPASHydroIncrementVariables_rttovcpp)
+    set AnalysisVariables = ($AnalysisVariables $hydro)
+  end
+endif
+
 # substitute into yaml
 foreach VarGroup (Analysis Model State)
   if (${VarGroup} == Analysis) then

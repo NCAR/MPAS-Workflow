@@ -70,6 +70,11 @@ observations:
         amsua-cld_n15: amsua_n15
         amsua-cld_n18: amsua_n18
         amsua-cld_n19: amsua_n19
+        amsua-cld_metop-a_rttov: amsua_metop-a
+        amsua-cld_metop-b_rttov: amsua_metop-b
+        amsua-cld_n15_rttov: amsua_n15
+        amsua-cld_n18_rttov: amsua_n18
+        amsua-cld_n19_rttov: amsua_n19
 
       IODADirectory:
         da:
@@ -96,6 +101,11 @@ observations:
         amsua-cld_n15: amsua_n15
         amsua-cld_n18: amsua_n18
         amsua-cld_n19: amsua_n19
+        amsua-cld_metop-a_rttov: amsua_metop-a
+        amsua-cld_metop-b_rttov: amsua_metop-b
+        amsua-cld_n15_rttov: amsua_n15
+        amsua-cld_n18_rttov: amsua_n18
+        amsua-cld_n19_rttov: amsua_n19
         abi-clr_g16: abi_g16
         ahi-clr_himawari8: ahi_himawari8
 
@@ -126,6 +136,11 @@ observations:
           amsua-cld_n15: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
           amsua-cld_n18: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
           amsua-cld_n19: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_metop-a_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_metop-b_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_n15_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_n18_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_n19_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
 
           ## mhs
           mhs_metop-a: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
@@ -172,6 +187,11 @@ observations:
           amsua-cld_n15: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/no_bias
           amsua-cld_n18: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/no_bias
           amsua-cld_n19: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/no_bias
+          amsua-cld_metop-a_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/no_bias
+          amsua-cld_metop-b_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/no_bias
+          amsua-cld_n15_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/no_bias
+          amsua-cld_n18_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/no_bias
+          amsua-cld_n19_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/no_bias
 
           ## mhs
           mhs_metop-a: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/no_bias
@@ -214,6 +234,11 @@ observations:
       - amsua-cld_n15
       - amsua-cld_n18
       - amsua-cld_n19
+      - amsua-cld_metop-a_rttov
+      - amsua-cld_metop-b_rttov
+      - amsua-cld_n15_rttov
+      - amsua-cld_n18_rttov
+      - amsua-cld_n19_rttov
       - amsua-all_metop-a
       - amsua-all_metop-b
       - amsua-all_metop-c
@@ -260,6 +285,11 @@ observations:
         amsua-cld_n15: amsua_n15
         amsua-cld_n18: amsua_n18
         amsua-cld_n19: amsua_n19
+        amsua-cld_metop-a_rttov: amsua_metop-a
+        amsua-cld_metop-b_rttov: amsua_metop-b
+        amsua-cld_n15_rttov: amsua_n15
+        amsua-cld_n18_rttov: amsua_n18
+        amsua-cld_n19_rttov: amsua_n19
         amsua-all_metop-a: amsua_metop-a
         amsua-all_metop-b: amsua_metop-b
         amsua-all_metop-c: amsua_metop-c
@@ -316,6 +346,11 @@ observations:
           amsua-cld_n15: /glade/derecho/scratch/liuz/pandac_common/obsiodav3_intScanP_20230927/2018/raw_obs
           amsua-cld_n18: /glade/derecho/scratch/liuz/pandac_common/obsiodav3_intScanP_20230927/2018/raw_obs
           amsua-cld_n19: /glade/derecho/scratch/liuz/pandac_common/obsiodav3_intScanP_20230927/2018/raw_obs
+          amsua-cld_metop-a_rttov: /glade/derecho/scratch/liuz/pandac_common/obsiodav3_intScanP_20230927/2018/raw_obs
+          amsua-cld_metop-b_rttov: /glade/derecho/scratch/liuz/pandac_common/obsiodav3_intScanP_20230927/2018/raw_obs
+          amsua-cld_n15_rttov: /glade/derecho/scratch/liuz/pandac_common/obsiodav3_intScanP_20230927/2018/raw_obs
+          amsua-cld_n18_rttov: /glade/derecho/scratch/liuz/pandac_common/obsiodav3_intScanP_20230927/2018/raw_obs
+          amsua-cld_n19_rttov: /glade/derecho/scratch/liuz/pandac_common/obsiodav3_intScanP_20230927/2018/raw_obs
           amsua-all_metop-a: /glade/derecho/scratch/liuz/pandac_common/obsiodav3_intScanP_20230927/2018/raw_obs
           amsua-all_metop-b: /glade/derecho/scratch/liuz/pandac_common/obsiodav3_intScanP_20230927/2018/raw_obs
           amsua-all_n15: /glade/derecho/scratch/liuz/pandac_common/obsiodav3_intScanP_20230927/2018/raw_obs
@@ -389,6 +424,11 @@ observations:
           amsua-cld_n15: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
           amsua-cld_n18: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
           amsua-cld_n19: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_metop-a_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_metop-b_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_n15_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_n18_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_n19_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
 
           ## mhs
           mhs_metop-a: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
@@ -435,6 +475,11 @@ observations:
       - amsua-cld_n15
       - amsua-cld_n18
       - amsua-cld_n19
+      - amsua-cld_metop-a_rttov
+      - amsua-cld_metop-b_rttov
+      - amsua-cld_n15_rttov
+      - amsua-cld_n18_rttov
+      - amsua-cld_n19_rttov
       - amsua-all_metop-a
       - amsua-all_metop-b
       - amsua-all_metop-c
@@ -478,6 +523,11 @@ observations:
         amsua-cld_n15: amsua_n15
         amsua-cld_n18: amsua_n18
         amsua-cld_n19: amsua_n19
+        amsua-cld_metop-a_rttov: amsua_metop-a
+        amsua-cld_metop-b_rttov: amsua_metop-b
+        amsua-cld_n15_rttov: amsua_n15
+        amsua-cld_n18_rttov: amsua_n18
+        amsua-cld_n19_rttov: amsua_n19
         amsua-all_metop-a: amsua_metop-a
         amsua-all_metop-b: amsua_metop-b
         amsua-all_metop-c: amsua_metop-c
@@ -527,6 +577,11 @@ observations:
           amsua-cld_n15: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
           amsua-cld_n18: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
           amsua-cld_n19: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
+          amsua-cld_metop-a_rttov: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
+          amsua-cld_metop-b_rttov: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
+          amsua-cld_n15_rttov: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
+          amsua-cld_n18_rttov: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
+          amsua-cld_n19_rttov: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
           amsua-all_metop-a: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
           amsua-all_metop-b: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
           amsua-all_metop-c: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
@@ -607,6 +662,11 @@ observations:
           amsua-cld_n15: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
           amsua-cld_n18: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
           amsua-cld_n19: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
+          amsua-cld_metop-a_rttov: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
+          amsua-cld_metop-b_rttov: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
+          amsua-cld_n15_rttov: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
+          amsua-cld_n18_rttov: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
+          amsua-cld_n19_rttov: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
 
           ## mhs
           mhs_metop-a: /glade/campaign/mmm/parc/zhuming/pandac/obs/ioda_v3/2025
@@ -667,6 +727,11 @@ observations:
       - amsua-cld_n15
       - amsua-cld_n18
       - amsua-cld_n19
+      - amsua-cld_metop-a_rttov
+      - amsua-cld_metop-b_rttov
+      - amsua-cld_n15_rttov
+      - amsua-cld_n18_rttov
+      - amsua-cld_n19_rttov
       - iasi_metop-a
       - iasi_metop-b
       - iasi_metop-c
@@ -684,6 +749,11 @@ observations:
         amsua-cld_n15: amsua_n15
         amsua-cld_n18: amsua_n18
         amsua-cld_n19: amsua_n19
+        amsua-cld_metop-a_rttov: amsua_metop-a
+        amsua-cld_metop-b_rttov: amsua_metop-b
+        amsua-cld_n15_rttov: amsua_n15
+        amsua-cld_n18_rttov: amsua_n18
+        amsua-cld_n19_rttov: amsua_n19
         abi-clr_g16: abi_g16
         ahi-clr_himawari8: ahi_himawari8
 
@@ -725,6 +795,11 @@ observations:
         amsua-cld_n15: amsua_n15
         amsua-cld_n18: amsua_n18
         amsua-cld_n19: amsua_n19
+        amsua-cld_metop-a_rttov: amsua_metop-a
+        amsua-cld_metop-b_rttov: amsua_metop-b
+        amsua-cld_n15_rttov: amsua_n15
+        amsua-cld_n18_rttov: amsua_n18
+        amsua-cld_n19_rttov: amsua_n19
         abi-clr_g16: abi_g16
         ahi-clr_himawari8: ahi_himawari8
         saca: saca
@@ -761,6 +836,11 @@ observations:
           amsua-cld_n15: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/raw_obs
           amsua-cld_n18: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/raw_obs
           amsua-cld_n19: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/raw_obs
+          amsua-cld_metop-a_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/raw_obs
+          amsua-cld_metop-b_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/raw_obs
+          amsua-cld_n15_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/raw_obs
+          amsua-cld_n18_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/raw_obs
+          amsua-cld_n19_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/raw_obs
 
           ## mhs
           mhs_metop-a: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/no_bias
@@ -808,6 +888,11 @@ observations:
           amsua-cld_n15: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
           amsua-cld_n18: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
           amsua-cld_n19: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_metop-a_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_metop-b_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_n15_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_n18_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
+          amsua-cld_n19_rttov: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr
 
           ## mhs
           mhs_metop-a: /glade/campaign/mmm/parc/jban/pandac/obsiodav3_intScanP_20230927/2018/bias_corr

@@ -216,18 +216,22 @@
     horizontal_mesh: {{RADTHINDISTANCE}}
     action:
       name: reduce obs space
-  - filter: GOMsaver
-    filename: {{OutDBDir}}{{MemberDir}}/{{geoPrefix}}_amsua_n18.nc4
-  - filter: YDIAGsaver
-    filename: {{OutDBDir}}{{MemberDir}}/{{diagPrefix}}_amsua_n18.nc4
-    filter variables:
-    - name: brightness_temperature_assuming_clear_sky
-      channels: *amsua_n18_channels
-    - name: transmittances_of_atmosphere_layer
-      channels: *amsua_n18_channels
-    - name: brightness_temperature_jacobian_surface_emissivity
-      channels: *amsua_n18_channels
-    - name: brightness_temperature_jacobian_skin_temperature_at_surface
-      channels: *amsua_n18_channels
-    - name: surface_emissivity
-      channels: *amsua_n18_channels
+#  - filter: GOMsaver
+#    filename: {{OutDBDir}}{{MemberDir}}/{{geoPrefix}}_amsua_n18.nc4
+#  - filter: YDIAGsaver
+#    filename: {{OutDBDir}}{{MemberDir}}/{{diagPrefix}}_amsua_n18.nc4
+#    filter variables:
+#    - name: brightness_temperature_assuming_clear_sky
+#      channels: *amsua_n18_channels
+#    - name: transmittances_of_atmosphere_layer
+#      channels: *amsua_n18_channels
+#    - name: brightness_temperature_jacobian_surface_emissivity
+#      channels: *amsua_n18_channels
+#    - name: brightness_temperature_jacobian_skin_temperature_at_surface
+#      channels: *amsua_n18_channels
+#    - name: brightness_temperature_jacobian_air_temperature
+#      channels: *amsua_n18_channels
+#    - name: brightness_temperature_jacobian_water_vapor_mixing_ratio_wrt_dry_air
+#      channels: *amsua_n18_channels
+#    - name: surface_emissivity
+#      channels: *amsua_n18_channels
