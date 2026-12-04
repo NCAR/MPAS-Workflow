@@ -1,19 +1,23 @@
   obs filters:
-  - filter: GOMsaver
-    filename: {{OutDBDir}}{{MemberDir}}/{{geoPrefix}}_mhs_n18.nc4
-  - filter: YDIAGsaver
-    filename: {{OutDBDir}}{{MemberDir}}/{{diagPrefix}}_mhs_n18.nc4
-    filter variables:
-    - name: brightness_temperature_assuming_clear_sky
-      channels: *mhs_n18_channels
-    - name: transmittances_of_atmosphere_layer
-      channels: *mhs_n18_channels
-    - name: brightness_temperature_jacobian_surface_emissivity
-      channels: *mhs_n18_channels
-    - name: brightness_temperature_jacobian_skin_temperature_at_surface
-      channels: *mhs_n18_channels
-    - name: surface_emissivity
-      channels: *mhs_n18_channels
+#  - filter: GOMsaver
+#    filename: {{OutDBDir}}{{MemberDir}}/{{geoPrefix}}_mhs_n18.nc4
+#  - filter: YDIAGsaver
+#    filename: {{OutDBDir}}{{MemberDir}}/{{diagPrefix}}_mhs_n18.nc4
+#    filter variables:
+#    - name: brightness_temperature_assuming_clear_sky
+#      channels: *mhs_n18_channels
+#    - name: transmittances_of_atmosphere_layer
+#      channels: *mhs_n18_channels
+#    - name: brightness_temperature_jacobian_surface_emissivity
+#      channels: *mhs_n18_channels
+#    - name: brightness_temperature_jacobian_skin_temperature_at_surface
+#      channels: *mhs_n18_channels
+#    - name: brightness_temperature_jacobian_air_temperature
+#      channels: *mhs_n18_channels
+#    - name: brightness_temperature_jacobian_water_vapor_mixing_ratio_wrt_dry_air
+#      channels: *mhs_n18_channels
+#    - name: surface_emissivity
+#      channels: *mhs_n18_channels
 
   - filter: Gaussian_Thinning
     horizontal_mesh: {{RADTHINDISTANCE}}

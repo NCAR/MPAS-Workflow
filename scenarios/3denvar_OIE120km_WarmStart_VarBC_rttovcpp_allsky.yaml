@@ -1,0 +1,69 @@
+# 3DEnVar cycling with the RTTOV v14 C++ interface (RTTOVCPP):
+#   clear-sky AMSU-A/MHS (*_rttov) plus all-sky AMSU-A (amsua-cld_*_rttov)
+#   with hydrometeor Jacobians.
+# Requires an mpas-bundle whose ufo includes the RTTOVCPP all-sky Jacobian
+# (TL/AD) support; set build.mpas bundle accordingly.
+experiment:
+  suffix: '_VarBC_rttovcpp_allsky'
+#build:
+#  mpas bundle: /path/to/mpas-bundle/build
+observations:
+  resource: PANDACArchiveForVarBC
+  fixedCoeff: /glade/campaign/mmm/parc/liuz/pandac_common/satbias
+  fixedTlapmeanCov: /glade/campaign/mmm/parc/liuz/pandac_common/satbias/2018
+  initialVARBCcoeff: /glade/campaign/mmm/parc/liuz/pandac_common/satbias/2018
+members:
+  n: 1
+model:
+  outerMesh: 120km
+  innerMesh: 120km
+  ensembleMesh: 120km
+firstbackground:
+  resource: "PANDAC.GFS"
+externalanalyses:
+  resource: "GFS.PANDAC"
+variational:
+  DAType: 3denvar
+  biasCorrection: True
+  nInnerIterations: [60,60,]
+  ensemble:
+    forecasts:
+      resource: "PANDAC.GEFS"
+  post: [verifyobs]
+  observers: [
+    aircraft,
+    gnssrobndropp1d,
+    satwind,
+    satwnd,
+    sfc,
+    sondes,
+    amsua_metop-a_rttov,
+    amsua_metop-b_rttov,
+    amsua_n15_rttov,
+    amsua_n18_rttov,
+    amsua_n19_rttov,
+    amsua-cld_metop-a_rttov,
+    amsua-cld_metop-b_rttov,
+    amsua-cld_n15_rttov,
+    amsua-cld_n18_rttov,
+    amsua-cld_n19_rttov,
+    mhs_metop-a_rttov,
+    mhs_metop-b_rttov,
+    mhs_n18_rttov,
+    mhs_n19_rttov,
+  ]
+  job:
+    120km:
+      # Assuming 60 total inner iterations
+      120km:
+        3denvar:
+          nodes: 1
+          PEPerNode: 128
+          memory: 235GB
+          baseSeconds: 1800
+          secondsPerEnVarMember: 15
+forecast:
+  post: [verifymodel]
+workflow:
+  first cycle point: 20180414T18
+  final cycle point: 20180415T00

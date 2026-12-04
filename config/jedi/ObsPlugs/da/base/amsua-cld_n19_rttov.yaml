@@ -1,0 +1,32 @@
+- obs space:
+    <<: *ObsSpace
+    name: amsua-cld_n19
+    _obsdatain: &ObsDataIn
+      engine:
+        type: H5File
+        obsfile: {{InDBDir}}/amsua_n19_rttov_obs_{{thisValidDate}}.h5
+    _obsdataout: &ObsDataOut
+      engine:
+        type: H5File
+        obsfile: {{OutDBDir}}{{MemberDir}}/{{obsPrefix}}_amsua-cld_n19{{ObsOutSuffix}}.h5
+    obsdatain: *{{ObsDataIn}}
+    {{ObsDataOut}}
+    simulated variables: [brightnessTemperature]
+    channels: &amsua-cld_n19_channels 1-4,15
+    #channels: 1-15
+  obs error: *ObsErrorDiagonal
+  <<: *horizObsLoc
+  obs operator:
+    name: RTTOVCPP
+    CoefPath: /glade/work/jkim/rtms/rttov-14/rtcoef_rttov14/rttov13pred54L/
+    SensorID: noaa_19_amsua_o3
+    sensor: microwave
+    use hydrometeors: true
+    hydrometeor variables: [
+      mixing_ratio_of_cloud_liquid_water,
+      mixing_ratio_of_cloud_ice,
+      mixing_ratio_of_rain,
+      mixing_ratio_of_snow,
+      mixing_ratio_of_graupel,
+      cloud_area_fraction_in_atmosphere_layer
+    ]
