@@ -89,7 +89,7 @@ class HofX(Component):
 
     ## maxIODAPoolSize
     # maximum number of IO pool members in IODA writer class
-    # OPTIONS: 1 to NPE, 4 for reduced runtime, default: 10
+    # OPTIONS: 1 to NPE, 4 for reduced runtime using the OSDF container
     'maxIODAPoolSize': [4, int],
 
     ## radianceThinningDistance
