@@ -31,7 +31,7 @@ firstbackground:
           PrepareFirstBackground: "LinkWarmStartBackgrounds => ForecastFinished__"
         120km: # only available 20180414T18 (with o3vmr)
           directory: "/glade/campaign/mmm/parc/jban/pandac_common/120kmMeshGFS/FirstBackground_o3vmr/{{FirstCycleDate}}"
-        60km: # only available 20180414T18 (with o3vmr)
+        60km: # only available 20180414T18, 20200723T18
           directory: "/glade/campaign/mmm/parc/taosun/pandac/60kmMeshGFS/FirstBackground_NEW/{{FirstCycleDate}}"
         30km: # only available 20180414T18 (with o3vmr)
           directory: "/glade/campaign/mmm/parc/jban/pandac_common/30kmMeshGFS/FirstBackground_o3vmr/{{FirstCycleDate}}"
