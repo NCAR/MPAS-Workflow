@@ -133,6 +133,10 @@ fields:
 
   - field name: mole_fraction_of_ozone_in_air
     mpas template field: theta
+    mpas identity field: mole_fraction_of_ozone_in_air
+    mpas io name: o3vmr
+    mpas io scaling factor: 1.0e6  # from MPAS unit [mol/mol] to generic unit [ppmv]
+    positive definite: true
 
   - field name: mole_fraction_of_carbon_dioxide_in_air
     mpas template field: theta
