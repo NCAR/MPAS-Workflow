@@ -10,7 +10,15 @@ set MPASHydroIncrementVariables = ( \
   rain_water \
   snow_water \
 )
+set MPASHydroIncrementVariables_rttovcpp = ( \
+  mixing_ratio_of_cloud_liquid_water \
+  mixing_ratio_of_cloud_ice \
+  mixing_ratio_of_graupel \
+  mixing_ratio_of_rain \
+  mixing_ratio_of_snow \
+)
 set MPASHydroStateVariables = (${MPASHydroIncrementVariables} cldfrac)
+set MPASHydroStateVariables_rttovcpp = (${MPASHydroIncrementVariables_rttovcpp} cldfrac)
 
 set StandardAnalysisVariables = ( \
   water_vapor_mixing_ratio_wrt_moist_air \
