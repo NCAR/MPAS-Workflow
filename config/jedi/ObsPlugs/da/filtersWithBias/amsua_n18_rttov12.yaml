@@ -12,8 +12,11 @@
 #    test variables:
 #    - name: ObsFunction/CLWRetMW
 #      options:
-#        clwret_ch238: 1
-#        clwret_ch314: 2
+#        method: dualFrequency_MW
+#        channels:
+#          waterVapour: 1
+#          windows:
+#          - {channel: 2}
 #        clwret_types: [ObsValue]
 #    maxvalue: 999.0
 #    action:
@@ -26,8 +29,11 @@
 #    test variables:
 #    - name: ObsFunction/CLWRetMW
 #      options:
-#        clwret_ch238: 1
-#        clwret_ch314: 2
+#        method: dualFrequency_MW
+#        channels:
+#          waterVapour: 1
+#          windows:
+#          - {channel: 2}
 #        clwret_types: [HofX]
 #    maxvalue: 999.0
 #    action:
@@ -48,8 +54,11 @@
 #        clwret_function:
 #          name: ObsFunction/CLWRetMW
 #          options:
-#            clwret_ch238: 1
-#            clwret_ch314: 2
+#            method: dualFrequency_MW
+#            channels:
+#              waterVapour: 1
+#              windows:
+#              - {channel: 2}
 #            clwret_types: [ObsValue]
 #        obserr_function:
 #          name: ObsFunction/ObsErrorModelRamp
@@ -59,8 +68,11 @@
 #            xvar:
 #              name: ObsFunction/CLWRetSymmetricMW
 #              options:
-#                clwret_ch238: 1
-#                clwret_ch314: 2
+#                method: dualFrequency_MW
+#                channels:
+#                  waterVapour: 1
+#                  windows:
+#                  - {channel: 2}
 #                clwret_types: [ObsValue, HofX]
 #            x0:    [ 0.050,  0.030,  0.030,  0.020,  0.000,
 #                     0.000,  0.000,  0.000,  0.000,  0.000,
@@ -151,8 +163,11 @@
 #            xvar:
 #              name: ObsFunction/CLWRetSymmetricMW
 #              options:
-#                clwret_ch238: 1
-#                clwret_ch314: 2
+#                method: dualFrequency_MW
+#                channels:
+#                  waterVapour: 1
+#                  windows:
+#                  - {channel: 2}
 #                clwret_types: [ObsValue, HofX]
 #                bias_application: HofX
 #            x0:    [ 0.050,  0.030,  0.030,  0.020,  0.000,

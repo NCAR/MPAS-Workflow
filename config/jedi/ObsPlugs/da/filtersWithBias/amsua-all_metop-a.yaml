@@ -24,8 +24,11 @@
           xvar:
             name: ObsFunction/CLWRetSymmetricMW
             options:
-              clwret_ch238: 1
-              clwret_ch314: 2
+              method: dualFrequency_MW
+              channels:
+                waterVapour: 1
+                windows:
+                - {channel: 2}
               clwret_types: [ObsValue, HofX]
               #bias_application: ObsValue
           x0: &id1metopAamsua
@@ -69,8 +72,11 @@
     test variables:
     - name: ObsFunction/CLWRetMW
       options:
-        clwret_ch238: 1
-        clwret_ch314: 2
+        method: dualFrequency_MW
+        channels:
+          waterVapour: 1
+          windows:
+          - {channel: 2}
         clwret_types: [ObsValue]
     maxvalue: 999.0
     action:
@@ -85,8 +91,11 @@
     test variables:
     - name: ObsFunction/CLWRetMW
       options:
-        clwret_ch238: 1
-        clwret_ch314: 2
+        method: dualFrequency_MW
+        channels:
+          waterVapour: 1
+          windows:
+          - {channel: 2}
         clwret_types: [HofX]
     maxvalue: 999.0
     action:
@@ -158,14 +167,20 @@
           clwobs_function:
             name: ObsFunction/CLWRetMW
             options:
-              clwret_ch238: 1
-              clwret_ch314: 2
+              method: dualFrequency_MW
+              channels:
+                waterVapour: 1
+                windows:
+                - {channel: 2}
               clwret_types: [ObsValue]
           clwbkg_function:
             name: ObsFunction/CLWRetMW
             options:
-              clwret_ch238: 1
-              clwret_ch314: 2
+              method: dualFrequency_MW
+              channels:
+                waterVapour: 1
+                windows:
+                - {channel: 2}
               clwret_types: [HofX]
               #bias_application: HofX
           scatobs_function:
@@ -184,14 +199,20 @@
               clwobs_function:
                 name: ObsFunction/CLWRetMW
                 options:
-                  clwret_ch238: 1
-                  clwret_ch314: 2
+                  method: dualFrequency_MW
+                  channels:
+                    waterVapour: 1
+                    windows:
+                    - {channel: 2}
                   clwret_types: [ObsValue]
               clwbkg_function:
                 name: ObsFunction/CLWRetMW
                 options:
-                  clwret_ch238: 1
-                  clwret_ch314: 2
+                  method: dualFrequency_MW
+                  channels:
+                    waterVapour: 1
+                    windows:
+                    - {channel: 2}
                   clwret_types: [HofX]
                   #bias_application: HofX
               clwret_clearsky: *id1metopAamsua
@@ -203,8 +224,11 @@
               xvar:
                 name: ObsFunction/CLWRetSymmetricMW
                 options:
-                  clwret_ch238: 1
-                  clwret_ch314: 2
+                  method: dualFrequency_MW
+                  channels:
+                    waterVapour: 1
+                    windows:
+                    - {channel: 2}
                   clwret_types:
                   - ObsValue
                   - HofX
@@ -253,8 +277,11 @@
             xvar:
               name: ObsFunction/CLWRetSymmetricMW
               options:
-                clwret_ch238: 1
-                clwret_ch314: 2
+                method: dualFrequency_MW
+                channels:
+                  waterVapour: 1
+                  windows:
+                  - {channel: 2}
                 clwret_types: [ObsValue, HofX]
                 #bias_application: HofX
             x0:  *id1metopAamsua
