@@ -48,3 +48,4 @@ fields:
   - vorticity
   - w
   - refl10cm
+  - o3vmr
