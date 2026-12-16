@@ -11,6 +11,9 @@ observations:
   #- mtiasi
   - prepbufr
   - satwnd
+  - atms
+  job:
+    memory: 20GB
 experiment:
   name: 'GenerateObs'
   prefix: ''
