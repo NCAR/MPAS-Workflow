@@ -199,6 +199,15 @@ class Build(Component):
     AROPyiodaconvBundle = '/glade/derecho/scratch/jwittig/repos-s/mpas-bundle-cron/build-gnu-1p_latest'
     self._set('AROPyiodaconvPath', AROPyiodaconvBundle + '/lib/' + pyVersionDir)
 
+    # ATMS BUFR to IODA converter (bufr2ioda.x with 3x3 spatial remapping)
+    # ---------------------------------------------------------------------
+    # use bufr2ioda.x with bufr_ncep_atms_remap.yaml,
+    # and atms_beamwidth.txt, which is needed by the remapping
+    ATMSConverterBundle = '/glade/derecho/scratch/jwittig/repos-s/mpas-bundle-cron/build-gnu-1p_latest'
+    self._set('bufr2iodaEXE', 'bufr2ioda.x')
+    self._set('bufr2iodaBuildDir', ATMSConverterBundle + '/bin')
+    self._set('ATMSConverterConfigDir', ATMSConverterBundle + '/iodaconv/test/testinput')
+
     # Mean state calculator
     # ---------------------
     #self._set('meanStateExe', 'mpasjedi_ens_mean_variance.x')

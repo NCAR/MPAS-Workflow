@@ -83,6 +83,29 @@ foreach gdasfile ( *"gdas."* )
    # re-triggers glob expansion.
    if ( ! -e ${gdasfile} ) continue
 
+   # ATMS is not supported by obs2ioda; convert it with bufr2ioda.x, including
+   # the 3x3 spatial remapping of brightness temperature
+   if ( ${gdasfile} =~ *"atms"* ) then
+     echo "Running ${bufr2iodaEXE} for ${gdasfile}"
+     set log = logs/log-converter_atms
+     rm -f $log
+     # the remapping reads atms_beamwidth.txt from the current directory
+     ln -sf ${ATMSConverterConfigDir}/atms_beamwidth.txt ./
+     sed -e 's@^\( *obsdatain:\).*@\1 "./'${gdasfile}'"@' \
+         -e 's@^\( *obsdataout:\).*@\1 "./atms_{splits/satId}_obs_'${thisValidDate}'.h5"@' \
+         ${ATMSConverterConfigDir}/bufr_ncep_atms_remap.yaml >! bufr_ncep_atms_remap.yaml
+     ${bufr2iodaBuildDir}/${bufr2iodaEXE} bufr_ncep_atms_remap.yaml >&! $log
+     set atmsStatus = $status
+     set atmsFiles = ( atms_*_obs_${thisValidDate}.h5 )
+     if ( $atmsStatus != 0 || ! -e ${atmsFiles[1]} ) then
+       echo "$0 (ERROR): Pre-processing ATMS observations to IODA-v3 failed" > ./FAIL-converter_atms
+       exit 1
+     endif
+     echo "Created ${atmsFiles}"
+     rm -f $gdasfile atms_beamwidth.txt
+     continue
+   endif
+
    echo "Running ${obs2iodaEXE} for ${gdasfile}"
    # link SpcCoeff files for converting IR radiances to brightness temperature
    if ( ${gdasfile} =~ *"cris"* && ${ccyy} >= '2021' ) then
