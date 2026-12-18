@@ -28,7 +28,7 @@ class VerifyObs(Component):
   diagnosticsDir = 'diagnostic_stats/obs'
   variablesWithDefaults = {
       'script directory': [
-          '/glade/work/jwittig/repos1/mpas-bundle-cron-src/mpas-bundle/mpas-jedi/graphics',
+          '/glade/work/jwittig/repos1/mpas-jedi-graphics-cron',
           str
       ],
   }
