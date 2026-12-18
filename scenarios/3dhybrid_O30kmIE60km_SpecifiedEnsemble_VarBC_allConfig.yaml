@@ -7,7 +7,6 @@ experiment:
   #name: ''
 
 build:
-  mpas bundle: /glade/campaign/mmm/parc/ivette/pandac/codeBuild/mpasBundle_saca_dev_10Jun2024/build_SP
   #forecast directory: ''
   bundle compiler used: gnu-openmpi
 
@@ -160,7 +159,7 @@ variational:
   post: [verifyobs]
   subwindow: 1
   concatenateObsFeedback: True
-  IRVISlandCoeff: USGS
+  IRVISlandCoeff: IGBP
   ensemble:
     forecasts:
       resource: "PANDAC.EDA"
@@ -239,7 +238,7 @@ hofx:
   post: [verifyobs]
   subwindow: 1
   concatenateObsFeedback: True
-  IRVISlandCoeff: USGS
+  IRVISlandCoeff: IGBP
   job:
     30km:
       seconds: 600
@@ -396,13 +395,11 @@ observations:
   initialVARBCcoeff: /glade/campaign/mmm/parc/jban/pandac_common/obs/satbias/2018
 
 verifyobs:
-  script directory: /glade/u/home/taosun/work/Derecho/MPAS/Graphics_Python
   job:
     seconds: 1100
     secondsPerMember: 120
 
 verifymodel:
-  script directory: /glade/u/home/taosun/work/Derecho/MPAS/Graphics_Python
   job:
     defaults:
       seconds: 2000
