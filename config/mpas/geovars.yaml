@@ -292,6 +292,8 @@ fields:
 
   - field name: cloud_area_fraction_in_atmosphere_layer
     mpas template field: theta
+    mpas identity field: cloud_area_fraction_in_atmosphere_layer
+    mpas io name: cldfrac
 
   - field name: average_surface_temperature_within_field_of_view
     mpas template field: u10

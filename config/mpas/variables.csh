@@ -10,7 +10,10 @@ set MPASHydroIncrementVariables = ( \
   rain_water \
   snow_water \
 )
-set MPASHydroStateVariables = (${MPASHydroIncrementVariables} cldfrac)
+set MPASHydroStateVariables = ( \
+  ${MPASHydroIncrementVariables} \
+  cloud_area_fraction_in_atmosphere_layer \
+)
 
 set StandardAnalysisVariables = ( \
   water_vapor_mixing_ratio_wrt_moist_air \
@@ -62,7 +65,7 @@ set SACAStateVariables = ( \
   cloud_liquid_ice \
   snow_water \
   cloud_ice_number_concentration \
-  cldfrac \
+  cloud_area_fraction_in_atmosphere_layer \
   xland \
   air_pressure \
   pressure_p \
